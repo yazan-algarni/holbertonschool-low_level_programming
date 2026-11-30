@@ -47,9 +47,9 @@ return (NULL);
 dog->name = _strdup_dog(name);
 if (dog->name == NULL)
 {
- free(dog);
- return (NULL);
- }
+free(dog);
+return (NULL);
+}
 dog->owner = _strdup_dog(owner);
 if (dog->owner == NULL)
 {
