@@ -5,13 +5,13 @@
 * @d: pointer to the struct dog
 * @name: name of dog
 * @age: age of dog
-* @char: owner of dog
+* @owner: owner of dog
 *
-* return: nothing
+* return: void
 */
 void init_dog(struct dog *d, char *name, float age, char *owner)
 {
-	if(d == NULL)
+	if (d == NULL)
 		return;
 
 	d->name = name;
