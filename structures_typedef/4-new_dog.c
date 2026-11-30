@@ -29,10 +29,8 @@ char *_strdup_dog(char *str)
 * @age: age of dog
 * @owner: owner of dog
 *
-* return: data or null
+* Return: pointer of new dog or null
 */
-
-
 dog_t *new_dog(char *name, float age, char *owner)
 {
 
