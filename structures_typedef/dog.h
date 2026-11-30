@@ -15,7 +15,7 @@ struct dog
 	float age;
 	char *owner;
 
-}
+};
 
 typedefstruct dog dog_t;
 
