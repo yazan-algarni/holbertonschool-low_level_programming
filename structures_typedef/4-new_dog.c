@@ -24,7 +24,7 @@ char *_strdup_dog(char *str)
 	return (copy);
 }
 /**
-* dog_t - creat new dog
+* new_dog - creat new dog
 * @name: name of dog
 * @age: age of dog
 * @owner: owner of dog
