@@ -1,6 +1,6 @@
 #include "function_pointers.h"
 /**
-* for an intger
+* int_index - search for intger number
 * @array: the array
 * @size: the number of element
 * @cmp: pointer to the function

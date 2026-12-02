@@ -1,6 +1,6 @@
 #include "function_pointers.h"
 /**
-* array_iterator
+* array_iterator - execute on each element
 * @array: array
 * @size: size of array
 * @action: pointer to the function
