@@ -3,14 +3,20 @@
 * for an intger
 * @array: the array
 * @size: the number of element
-* @action: index 
+* @cmp: pointer to the function
 *
 * Return: void
 */
-int int_index(int *array, int size, int (*cmp)(int));
+int int_index(int *array, int size, int (*cmp)(int))
 {
-	if (array == NULL || action == NULL)
-		return;
-	
+	int i;
 
+	if (array == NULL || cmp == NULL || size <= 0)
+		return (-1);
+	for (i = 0; i < size; i++)
+	{
+		if (cmp(array[i]))
+			return (i);
+	}
+	return (-1);
 }
