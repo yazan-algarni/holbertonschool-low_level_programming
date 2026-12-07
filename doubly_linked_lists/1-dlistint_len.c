@@ -7,13 +7,13 @@
 */
 size_t dlistint_len(const dlistint_t *h)
 {
-	size_t long;
+	size_t node;
 
 	while(h)
 	{
-		long++;
+		node++;
 		h = h->next;
 	}
 
-	return (long);
+	return (node);
 }
