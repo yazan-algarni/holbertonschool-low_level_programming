@@ -7,7 +7,7 @@
 */
 void free_dlistint(dlistint_t *head)
 {
-	dlistint *i;
+	dlistint_t *i;
 
 	while (head)
 	{
