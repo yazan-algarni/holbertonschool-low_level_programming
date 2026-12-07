@@ -1,9 +1,10 @@
 #include "lists.h"
 /**
-* get_dnodeint_at_index - 
+* get_dnodeint_at_index -  returns the nth node of a dlistint_t
+* @head: pointer to dlistint
+* @index: index of node
 *
-*
-* Return:
+* Return: value of node or null
 */
 dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index)
 {
