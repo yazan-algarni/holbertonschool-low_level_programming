@@ -30,7 +30,7 @@ int main(void)
             continue;
         }
 
-        if (choice == 2)
+        if (choice == 3)
         {
             printf("A: ");
             if (scanf("%lf", &a) != 1)
@@ -39,7 +39,7 @@ int main(void)
             if (scanf("%lf", &b) != 1)
                 break;
 
-            printf("Result: %g\n", a - b);
+            printf("Result: %g\n", a * b);
         }
     }
 
