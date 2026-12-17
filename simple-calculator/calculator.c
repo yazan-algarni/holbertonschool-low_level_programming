@@ -3,6 +3,7 @@
 int main(void)
 {
     int choice;
+    double a, b;
 
     while (1)
     {
@@ -29,7 +30,17 @@ int main(void)
             continue;
         }
 
-        /* العمليات لم تُنفَّذ بعد */
+        if (choice == 1)
+        {
+            printf("A: ");
+            if (scanf("%lf", &a) != 1)
+                break;
+            printf("B: ");
+            if (scanf("%lf", &b) != 1)
+                break;
+
+            printf("Result: %g\n", a + b);
+        }
     }
 
     return 0;
