@@ -30,7 +30,7 @@ int main(void)
             continue;
         }
 
-        if (choice == 3)
+        if (choice == 4)
         {
             printf("A: ");
             if (scanf("%lf", &a) != 1)
@@ -39,7 +39,10 @@ int main(void)
             if (scanf("%lf", &b) != 1)
                 break;
 
-            printf("Result: %g\n", a * b);
+            if (b == 0.0)
+                printf("Error: division by zero\n");
+            else
+                printf("Result: %g\n", a / b);
         }
     }
 
