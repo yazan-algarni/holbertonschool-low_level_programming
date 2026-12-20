@@ -13,7 +13,7 @@ int main(int argc, char **argv)
 
         if (argc > 1)
         {
-                printf("%d\n", argv[1] * argv[2]);
+                printf("%c\n", argv[1] * argv[2]);
         }
 
         return (0);
