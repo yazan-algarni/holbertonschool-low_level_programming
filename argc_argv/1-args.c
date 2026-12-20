@@ -7,9 +7,10 @@
 *
 * Return: void
 */
-int main(int argc, char **argv)
+int main(int argc, char *argv[] __attribute__((unused)))
 {
-        printf("%d\n", args);
+{
+        printf("%d\n", args - 1);
         return (0);
 }
 
