@@ -5,11 +5,11 @@
 * @argc: number of argv
 * @argv: value of argc
 *
-* Return: void
+* Return: main
 */
 int main(int argc, char **argv)
 {
-        if (argc > 1)
+        if (argc != 3)
         {
 		printf("Error\n");
 		return (1);
