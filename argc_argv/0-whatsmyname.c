@@ -1,5 +1,5 @@
 #include <stdlib.h>
-#include <sdtio.h>
+#include <stdio.h>
 /**
 * main - print name of program
 * @argc: number of argv
